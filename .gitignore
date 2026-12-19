@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.db
+*.db-*
+*.vault
+*.share
+*.enc
+.env
+.env.*
+*.key
+*.pem
+*.sqlite*
+*.pcap*
+*.log
